@@ -19,4 +19,4 @@ The project could also be an space of discussion of algorithms, implementation, 
 
 ## Structure of the library
 
-The definicions of the structure of the library is discussed in [structure](structure)
+The definicions of the structure of the library is discussed in [../structure](structure)
