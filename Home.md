@@ -6,7 +6,7 @@ All ideas expressed here will be further discussed.
 ## General considerations
 
 The library should be primarily an "easy-to-use" resource, rather than a highly optimized numerical set of routines. 
-It should aim to be a Fortran 2003+ library similar to numpy/scipy.
+It should aim to be a **Fortran 2003+** library similar to numpy/scipy.
 
 The project could also be an space of discussion of algorithms, implementation, routines, and their use.
 
