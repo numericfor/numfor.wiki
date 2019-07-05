@@ -19,4 +19,6 @@ The project could also be an space of discussion of algorithms, implementation, 
 
 ## Structure of the library
 
-The definicions of the structure of the library is discussed in [structure](structure)
+The definitions of the structure of the library are discussed in [structure](structure)
+
+The documentation and documentation system are discussed in [documentation](docum)
